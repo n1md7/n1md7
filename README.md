@@ -1,6 +1,6 @@
 ![github-header-image](https://github.com/user-attachments/assets/77b1e7c4-2e22-42d7-acd5-c903149adb98)
 
-- 🔭 I’m currently working on [Quoridor 3D](https://n1md7.github.io/GG-Soft-Quoridor/master/)
+- 🔭 I’m currently working on [Quoridor 3D](https://n1md7.github.io/GG-Soft-Quoridor)
 
 - 🌱 I’m currently learning **ThreeJs, R3f, DSA**
 
@@ -14,7 +14,7 @@
 <p align="left">
 <a href="https://codepen.io/n1md7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="n1md7" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/n1md7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="n1md7" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/n1md7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="n1md7" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/8108312/n1md7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="n1md7" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/n1md7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="n1md7" height="30" width="40" /></a>
 </p>
 
