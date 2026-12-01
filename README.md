@@ -4,7 +4,7 @@ I write **JavaScript & TypeScript end to end** — NestJS backends, Three.js/Pix
 React frontends, and TS on microcontrollers. Most of what's below started as *"can this actually run in a
 browser?"* and turned into something playable.
 
-- 🔭 I’m currently working on [Quoridor 3D](https://n1md7.github.io/GG-Soft-Quoridor)
+- 🔭 I’m currently working on [Undertaker 3D](https://n1md7.github.io/Undertaker/)
 - 🌱 I’m currently learning **ThreeJs, R3f, DSA**
 - 🔌 I also run TypeScript on microcontrollers with **Moddable / ESP32**
 - 💬 Ask me about **React, ThreeJs, GameDev, NestJS**
@@ -22,6 +22,12 @@ browser?"* and turned into something playable.
 ---
 
 <h2 align="left">Featured projects</h2>
+
+### 🎲 Quoridor 3D &nbsp;·&nbsp; <sub>[▶ play](https://n1md7.github.io/GG-Soft-Quoridor/) · [code](https://github.com/n1md7/GG-Soft-Quoridor)</sub>
+
+A 3D version of Quoridor on a 9×9 board. Move your pawn toward the opposite side while strategically placing walls to block your opponent — without blocking their path completely. A classic strategy game brought to life in 3D.
+
+`TypeScript` `Three.js` `Vite`
 
 ### 🕹️ 3D Game Boy World &nbsp;·&nbsp; <sub>[▶ play](https://n1md7.github.io/game-boy/) · [code](https://github.com/n1md7/game-boy)</sub>
 
